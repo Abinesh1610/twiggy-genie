@@ -1,0 +1,65 @@
+[
+  {
+    "id": "D001",
+    "restaurant_id": "R001",
+    "name": "Masala Dosa",
+    "description": "Crispy dosa with potato masala",
+    "price": 120,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D002",
+    "restaurant_id": "R001",
+    "name": "Idli Vada Combo",
+    "description": "Idli, vada and sambar",
+    "price": 95,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D003",
+    "restaurant_id": "R001",
+    "name": "Filter Coffee",
+    "description": "South Indian filter coffee",
+    "price": 35,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D004",
+    "restaurant_id": "R002",
+    "name": "Paneer Protein Bowl",
+    "description": "Paneer, grains and greens",
+    "price": 220,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D005",
+    "restaurant_id": "R002",
+    "name": "Chickpea Salad",
+    "description": "Chickpeas, vegetables and dressing",
+    "price": 160,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D006",
+    "restaurant_id": "R003",
+    "name": "Plain Dosa",
+    "description": "Classic crispy dosa",
+    "price": 80,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D007",
+    "restaurant_id": "R003",
+    "name": "Pongal",
+    "description": "Ven pongal with chutney",
+    "price": 90,
+    "category": "Main",
+    "is_available": true
+  }
+]

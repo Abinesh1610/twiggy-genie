@@ -1,0 +1,30 @@
+[
+  {
+    "intent": "find_restaurant",
+    "examples": [
+      "find dosa near me",
+      "show South Indian restaurants"
+    ]
+  },
+  {
+    "intent": "view_menu",
+    "examples": [
+      "show menu",
+      "what food is available"
+    ]
+  },
+  {
+    "intent": "add_to_cart",
+    "examples": [
+      "add two masala dosa",
+      "put this in my cart"
+    ]
+  },
+  {
+    "intent": "place_order",
+    "examples": [
+      "place my order",
+      "checkout"
+    ]
+  }
+]

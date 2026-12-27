@@ -1,0 +1,407 @@
+[
+  {
+    "id": "D001",
+    "restaurant_id": "R001",
+    "name": "Masala Dosa",
+    "description": "Crispy dosa with potato masala",
+    "price": 120,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D002",
+    "restaurant_id": "R001",
+    "name": "Idli Vada Combo",
+    "description": "Idli, vada and sambar",
+    "price": 95,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D003",
+    "restaurant_id": "R001",
+    "name": "Filter Coffee",
+    "description": "South Indian filter coffee",
+    "price": 35,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D004",
+    "restaurant_id": "R002",
+    "name": "Paneer Protein Bowl",
+    "description": "Paneer, grains and greens",
+    "price": 220,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D005",
+    "restaurant_id": "R002",
+    "name": "Chickpea Salad",
+    "description": "Chickpeas, vegetables and dressing",
+    "price": 160,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D006",
+    "restaurant_id": "R003",
+    "name": "Plain Dosa",
+    "description": "Classic crispy dosa",
+    "price": 80,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D007",
+    "restaurant_id": "R003",
+    "name": "Pongal",
+    "description": "Ven pongal with chutney",
+    "price": 90,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D008",
+    "restaurant_id": "R001",
+    "name": "Chicken Dum Biryani",
+    "description": "Aromatic basmati rice with spiced chicken",
+    "price": 220,
+    "category": "Biryani",
+    "is_available": true
+  },
+  {
+    "id": "D009",
+    "restaurant_id": "R001",
+    "name": "Mutton Biryani",
+    "description": "Traditional dum biryani with tender mutton",
+    "price": 280,
+    "category": "Biryani",
+    "is_available": true
+  },
+  {
+    "id": "D010",
+    "restaurant_id": "R001",
+    "name": "Egg Biryani",
+    "description": "Basmati rice with boiled eggs",
+    "price": 160,
+    "category": "Biryani",
+    "is_available": true
+  },
+  {
+    "id": "D011",
+    "restaurant_id": "R001",
+    "name": "Veg Biryani",
+    "description": "Basmati rice with mixed vegetables",
+    "price": 150,
+    "category": "Biryani",
+    "is_available": true
+  },
+  {
+    "id": "D012",
+    "restaurant_id": "R001",
+    "name": "Hyderabadi Biryani",
+    "description": "Hyderabadi-style dum biryani",
+    "price": 240,
+    "category": "Biryani",
+    "is_available": true
+  },
+  {
+    "id": "D013",
+    "restaurant_id": "R001",
+    "name": "Prawn Biryani",
+    "description": "Spiced basmati rice with prawns",
+    "price": 260,
+    "category": "Biryani",
+    "is_available": true
+  },
+  {
+    "id": "D014",
+    "restaurant_id": "R001",
+    "name": "Kerala Parotta",
+    "description": "Layered flaky Kerala parotta",
+    "price": 25,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D015",
+    "restaurant_id": "R001",
+    "name": "Bun Parotta",
+    "description": "Soft bun-shaped parotta",
+    "price": 60,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D016",
+    "restaurant_id": "R001",
+    "name": "Egg Kothu Parotta",
+    "description": "Chopped parotta with egg and spices",
+    "price": 130,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D017",
+    "restaurant_id": "R001",
+    "name": "Chicken Kothu Parotta",
+    "description": "Kothu parotta with chicken",
+    "price": 170,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D018",
+    "restaurant_id": "R001",
+    "name": "Chilli Parotta",
+    "description": "Parotta tossed in spicy chilli masala",
+    "price": 140,
+    "category": "Main",
+    "is_available": true
+  },
+  {
+    "id": "D019",
+    "restaurant_id": "R001",
+    "name": "Chicken 65",
+    "description": "Spicy fried chicken starter",
+    "price": 160,
+    "category": "Starter",
+    "is_available": true
+  },
+  {
+    "id": "D020",
+    "restaurant_id": "R001",
+    "name": "Chicken Lollipop",
+    "description": "Crispy chicken lollipops",
+    "price": 190,
+    "category": "Starter",
+    "is_available": true
+  },
+  {
+    "id": "D021",
+    "restaurant_id": "R001",
+    "name": "Paneer Tikka",
+    "description": "Grilled paneer with Indian spices",
+    "price": 180,
+    "category": "Starter",
+    "is_available": true
+  },
+  {
+    "id": "D022",
+    "restaurant_id": "R001",
+    "name": "Gobi 65",
+    "description": "Crispy spiced cauliflower",
+    "price": 120,
+    "category": "Starter",
+    "is_available": true
+  },
+  {
+    "id": "D023",
+    "restaurant_id": "R001",
+    "name": "French Fries",
+    "description": "Golden crispy salted fries",
+    "price": 100,
+    "category": "Starter",
+    "is_available": true
+  },
+  {
+    "id": "D024",
+    "restaurant_id": "R001",
+    "name": "Chilli Chicken",
+    "description": "Chicken tossed with chilli sauce",
+    "price": 190,
+    "category": "Starter",
+    "is_available": true
+  },
+  {
+    "id": "D025",
+    "restaurant_id": "R001",
+    "name": "Sweet Lassi",
+    "description": "Traditional sweet yoghurt drink",
+    "price": 70,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D026",
+    "restaurant_id": "R001",
+    "name": "Mango Lassi",
+    "description": "Creamy mango yoghurt drink",
+    "price": 90,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D027",
+    "restaurant_id": "R001",
+    "name": "Rose Milk",
+    "description": "Chilled milk with rose syrup",
+    "price": 60,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D028",
+    "restaurant_id": "R001",
+    "name": "Sugarcane Juice",
+    "description": "Fresh chilled sugarcane juice",
+    "price": 50,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D029",
+    "restaurant_id": "R001",
+    "name": "Fresh Lime Soda",
+    "description": "Refreshing lime soda",
+    "price": 45,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D030",
+    "restaurant_id": "R001",
+    "name": "Watermelon Juice",
+    "description": "Fresh watermelon juice",
+    "price": 60,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D031",
+    "restaurant_id": "R001",
+    "name": "Classic Virgin Mojito",
+    "description": "Mint, lime and soda mocktail",
+    "price": 90,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D032",
+    "restaurant_id": "R001",
+    "name": "Blue Mojito",
+    "description": "Blue citrus mocktail with mint",
+    "price": 110,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D033",
+    "restaurant_id": "R001",
+    "name": "Watermelon Mojito",
+    "description": "Watermelon mocktail with mint",
+    "price": 110,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D034",
+    "restaurant_id": "R001",
+    "name": "Orange Juice",
+    "description": "Fresh orange juice",
+    "price": 70,
+    "category": "Beverage",
+    "is_available": true
+  },
+  {
+    "id": "D035",
+    "restaurant_id": "R001",
+    "name": "Classic Veg Burger",
+    "description": "Vegetable patty burger",
+    "price": 120,
+    "category": "Burger",
+    "is_available": true
+  },
+  {
+    "id": "D036",
+    "restaurant_id": "R001",
+    "name": "Crispy Chicken Burger",
+    "description": "Crispy chicken patty burger",
+    "price": 170,
+    "category": "Burger",
+    "is_available": true
+  },
+  {
+    "id": "D037",
+    "restaurant_id": "R001",
+    "name": "Cheese Burger",
+    "description": "Cheese burger with vegetables",
+    "price": 150,
+    "category": "Burger",
+    "is_available": true
+  },
+  {
+    "id": "D038",
+    "restaurant_id": "R001",
+    "name": "Peri Peri Burger",
+    "description": "Spicy peri peri burger",
+    "price": 160,
+    "category": "Burger",
+    "is_available": true
+  },
+  {
+    "id": "D039",
+    "restaurant_id": "R001",
+    "name": "Double Patty Burger",
+    "description": "Double patty burger with cheese",
+    "price": 210,
+    "category": "Burger",
+    "is_available": true
+  },
+  {
+    "id": "D040",
+    "restaurant_id": "R001",
+    "name": "Vanilla Ice Cream",
+    "description": "Classic vanilla ice cream",
+    "price": 60,
+    "category": "Dessert",
+    "is_available": true
+  },
+  {
+    "id": "D041",
+    "restaurant_id": "R001",
+    "name": "Chocolate Ice Cream",
+    "description": "Rich chocolate ice cream",
+    "price": 70,
+    "category": "Dessert",
+    "is_available": true
+  },
+  {
+    "id": "D042",
+    "restaurant_id": "R001",
+    "name": "Strawberry Ice Cream",
+    "description": "Strawberry flavoured ice cream",
+    "price": 70,
+    "category": "Dessert",
+    "is_available": true
+  },
+  {
+    "id": "D043",
+    "restaurant_id": "R001",
+    "name": "Brownie with Ice Cream",
+    "description": "Chocolate brownie with ice cream",
+    "price": 130,
+    "category": "Dessert",
+    "is_available": true
+  },
+  {
+    "id": "D044",
+    "restaurant_id": "R001",
+    "name": "Gulab Jamun",
+    "description": "Milk dumplings in sugar syrup",
+    "price": 60,
+    "category": "Dessert",
+    "is_available": true
+  },
+  {
+    "id": "D045",
+    "restaurant_id": "R001",
+    "name": "Falooda",
+    "description": "Chilled dessert with vermicelli and ice cream",
+    "price": 110,
+    "category": "Dessert",
+    "is_available": true
+  }
+]

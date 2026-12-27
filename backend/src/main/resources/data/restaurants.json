@@ -1,0 +1,41 @@
+[
+  {
+    "id": "R001",
+    "name": "Chaat Hub 1",
+    "city": "Bengaluru",
+    "cuisine": "South Indian",
+    "description": "South Indian favourites in Bengaluru, cooked fresh.",
+    "lat": 13.04221,
+    "lng": 77.61355,
+    "rating": 4.7,
+    "open_hours": "10:00-23:00",
+    "is_open": true,
+    "price_band": 2
+  },
+  {
+    "id": "R002",
+    "name": "Green Bowl Kitchen",
+    "city": "Bengaluru",
+    "cuisine": "Healthy",
+    "description": "Fresh bowls, salads and wholesome meals.",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "rating": 4.5,
+    "open_hours": "09:00-22:00",
+    "is_open": true,
+    "price_band": 2
+  },
+  {
+    "id": "R003",
+    "name": "Dosa Corner",
+    "city": "Bengaluru",
+    "cuisine": "South Indian",
+    "description": "Dosa, idli and filter coffee.",
+    "lat": 12.9352,
+    "lng": 77.6245,
+    "rating": 4.3,
+    "open_hours": "07:00-22:00",
+    "is_open": true,
+    "price_band": 1
+  }
+]
